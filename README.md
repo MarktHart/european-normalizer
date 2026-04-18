@@ -126,6 +126,45 @@ normalizer("I'm a little teapot, short and stout. Tip me over and pour me out!")
 
     'i m a little teapot short and stout tip me over and pour me out '
 
+## Normalizing European languages
+
+For the 17 European languages in the Qwen3-ASR 1.7B set
+(`de, fr, es, pt, it, ru, tr, nl, sv, da, fi, pl, cs, el, hu, mk, ro`),
+`EuropeanTextNormalizer` applies the same depth of normalization as
+`EnglishTextNormalizer`: language-specific contractions, title
+abbreviations (`Dr.`, `Hr.`, `Sr.`, `д-р`, `κ.` …), filler-word removal,
+number-word → digit conversion, diacritic stripping, and whitespace
+collapsing. Rule files live at
+`whisper_normalizer/normalizers/european/{lang}.json` and can be refined
+per language without touching Python.
+
+Spelled-out number conversion uses
+[`text_to_num`](https://github.com/allo-media/text2num) for `de, fr, es,
+pt, it, nl`. For the remaining languages (`tr, pl, sv, da, fi, cs, el,
+hu, mk, ro`), a built-in parser driven by the `"numbers"` section of
+each JSON file handles cardinals up to the billions — including
+agglutinated single-word forms (`tjugofem`, `femogtyve`,
+`kaksikymmentäviisi`, `huszonöt`) and connector-based compounds
+(`douăzeci și cinci`, `дваесет и пет`). Heavily inflected ordinal/case
+forms (Polish `osiemnastym`, Hungarian `tizennyolcban`) and ultra-long
+compound years (Finnish `kaksituhattakahdeksantoista`) are not covered
+and stay as-is. Russian is supported for everything except spelled-out
+numbers, since there's no library coverage and user scope didn't include
+a Russian parser.
+
+``` python
+from whisper_normalizer.european import EuropeanTextNormalizer
+
+EuropeanTextNormalizer("de")("Hr. Müller hat zwanzig Euro.")
+# 'herr muller hat 20 euro'
+
+EuropeanTextNormalizer("fr")("Vingt-cinq chats, c'est énorme!")
+# '25 chats c est enorme'
+
+EuropeanTextNormalizer("ru")("Г-н Иванов и т.д.")
+# 'господин иванов и так далее'
+```
+
 ## Using BasicTextNormalizer in your mother tongue might be a bad idea
 
 Whisper Text Normalizer is not always recommended to be used. [Dr Kavya

@@ -1,0 +1,23 @@
+{
+  "fillers": ["eh", "ah", "hum", "hm", "mhm", "né"],
+  "contractions": {},
+  "abbreviations": {
+    "\\bsr\\b": "senhor ",
+    "\\bsra\\b": "senhora ",
+    "\\bsrta\\b": "senhorita ",
+    "\\bsrs\\b": "senhores ",
+    "\\bsras\\b": "senhoras ",
+    "\\bdr\\b": "doutor ",
+    "\\bdra\\b": "doutora ",
+    "\\bprof\\b": "professor ",
+    "\\bprofa\\b": "professora ",
+    "\\beng\\b": "engenheiro ",
+    "\\benga\\b": "engenheira ",
+    "\\bv\\s*\\.?\\s*ex\\b": "vossa excelencia",
+    "\\bexmo\\b": "excelentissimo ",
+    "\\betc\\b": "et cetera ",
+    "\\bpg\\b": "pagina ",
+    "\\bpag\\b": "pagina ",
+    "\\bav\\b": "avenida "
+  }
+}

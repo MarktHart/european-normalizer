@@ -1,0 +1,23 @@
+{
+  "fillers": ["euh", "hum", "hm", "mmh", "mhm", "ben", "bah"],
+  "contractions": {},
+  "abbreviations": {
+    "\\bmm\\b": "messieurs ",
+    "\\bmme\\b": "madame ",
+    "\\bmmes\\b": "mesdames ",
+    "\\bmlle\\b": "mademoiselle ",
+    "\\bmlles\\b": "mesdemoiselles ",
+    "\\bdr\\b": "docteur ",
+    "\\bpr\\b": "professeur ",
+    "\\bst\\b": "saint ",
+    "\\bste\\b": "sainte ",
+    "\\bsts\\b": "saints ",
+    "\\bstes\\b": "saintes ",
+    "\\bnº\\b": "numero ",
+    "\\betc\\b": "et caetera ",
+    "\\bcf\\b": "confer ",
+    "\\bapr\\.?\\s*j\\.?-?c\\b": "apres jesus christ",
+    "\\bav\\.?\\s*j\\.?-?c\\b": "avant jesus christ",
+    "\\bc\\.?-?à\\.?-?d\\b": "c est a dire"
+  }
+}

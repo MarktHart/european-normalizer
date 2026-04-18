@@ -1,0 +1,64 @@
+{
+  "fillers": [
+    "ıı",
+    "ııı",
+    "eee",
+    "ee",
+    "ımm",
+    "hı",
+    "ha"
+  ],
+  "contractions": {},
+  "abbreviations": {
+    "\\bdr\\b": "doktor ",
+    "\\bprof\\b": "profesör ",
+    "\\bdoç\\b": "doçent ",
+    "\\byrd\\b": "yardımcı ",
+    "\\bbay\\b": "bay ",
+    "\\bbn\\b": "bayan ",
+    "\\bsn\\b": "sayın ",
+    "\\bcad\\b": "cadde ",
+    "\\bsok\\b": "sokak ",
+    "\\bmh\\b": "mahalle ",
+    "\\bmah\\b": "mahalle ",
+    "\\bkrş\\b": "karşılaştırınız ",
+    "\\bbkz\\b": "bakınız ",
+    "\\bvb\\b": "ve benzeri ",
+    "\\bvs\\b": "vesaire ",
+    "\\bmö\\b": "milattan önce ",
+    "\\bms\\b": "milattan sonra ",
+    "\\byy\\b": "yüzyıl "
+  },
+  "numbers": {
+    "words": {
+      "sıfır": 0,
+      "bir": 1,
+      "iki": 2,
+      "üç": 3,
+      "dört": 4,
+      "beş": 5,
+      "altı": 6,
+      "yedi": 7,
+      "sekiz": 8,
+      "dokuz": 9,
+      "on": 10,
+      "yirmi": 20,
+      "otuz": 30,
+      "kırk": 40,
+      "elli": 50,
+      "altmış": 60,
+      "yetmiş": 70,
+      "seksen": 80,
+      "doksan": 90
+    },
+    "hundreds": {
+      "yüz": 100
+    },
+    "multipliers": {
+      "bin": 1000,
+      "milyon": 1000000,
+      "milyar": 1000000000
+    },
+    "connectors": []
+  }
+}

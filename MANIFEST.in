@@ -3,4 +3,5 @@ include LICENSE
 include CONTRIBUTING.md
 include README.md
 include whisper_normalizer/normalizers/english.json
+recursive-include whisper_normalizer/normalizers/european *.json
 recursive-exclude * __pycache__

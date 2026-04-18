@@ -1,0 +1,36 @@
+{
+  "fillers": ["uh", "uhm", "eh", "ehm", "euh", "hmm", "hm", "mhm"],
+  "contractions": {
+    "\\b't\\b": "het",
+    "\\b's\\b": "des",
+    "\\b'n\\b": "een",
+    "\\b'r\\b": "haar",
+    "\\b'k\\b": "ik",
+    "\\b'm\\b": "hem"
+  },
+  "abbreviations": {
+    "\\bdhr\\b": "de heer ",
+    "\\bmw\\b": "mevrouw ",
+    "\\bmevr\\b": "mevrouw ",
+    "\\bdr\\b": "dokter ",
+    "\\bprof\\b": "professor ",
+    "\\bmr\\b": "meester ",
+    "\\bdrs\\b": "doctorandus ",
+    "\\bing\\b": "ingenieur ",
+    "\\bir\\b": "ingenieur ",
+    "\\bnr\\b": "nummer ",
+    "\\bbv\\b": "bijvoorbeeld ",
+    "\\bbijv\\b": "bijvoorbeeld ",
+    "\\benz\\b": "enzovoort ",
+    "\\bca\\b": "circa ",
+    "\\betc\\b": "etcetera ",
+    "\\bnl\\b": "namelijk ",
+    "\\btgv\\b": "ten gevolge van ",
+    "\\bmbt\\b": "met betrekking tot ",
+    "\\bbijv\\b": "bijvoorbeeld ",
+    "\\bo\\s*\\.?\\s*a\\b": "onder andere",
+    "\\bm\\s*\\.?\\s*n\\b": "met name",
+    "\\bz\\s*\\.?\\s*g\\b": "zogenaamd",
+    "\\bi\\s*\\.?\\s*p\\s*\\.?\\s*v\\b": "in plaats van"
+  }
+}

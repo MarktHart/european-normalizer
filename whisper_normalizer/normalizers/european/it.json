@@ -1,0 +1,29 @@
+{
+  "fillers": ["eh", "ehm", "mh", "mmh", "mah", "boh", "uhm"],
+  "contractions": {},
+  "abbreviations": {
+    "\\bsig\\b": "signor ",
+    "\\bsigg\\b": "signori ",
+    "\\bsig\\s*\\.?\\s*ra\\b": "signora",
+    "\\bsig\\s*\\.?\\s*na\\b": "signorina",
+    "\\bdott\\b": "dottor ",
+    "\\bdott\\s*\\.?\\s*ssa\\b": "dottoressa",
+    "\\bdr\\b": "dottor ",
+    "\\bprof\\b": "professor ",
+    "\\bprof\\s*\\.?\\s*ssa\\b": "professoressa",
+    "\\bing\\b": "ingegner ",
+    "\\barch\\b": "architetto ",
+    "\\bavv\\b": "avvocato ",
+    "\\bon\\b": "onorevole ",
+    "\\brag\\b": "ragioniere ",
+    "\\bs\\s*\\.?\\s*p\\s*\\.?\\s*a\\b": "societa per azioni",
+    "\\bs\\s*\\.?\\s*r\\s*\\.?\\s*l\\b": "societa a responsabilita limitata",
+    "\\becc\\b": "eccetera ",
+    "\\bn\\s*\\.?\\s*ro\\b": "numero",
+    "\\bp\\s*\\.?\\s*es\\b": "per esempio",
+    "\\bad\\s*es\\b": "ad esempio",
+    "\\bs\\s*\\.?\\s*v\\s*\\.?\\s*p\\b": "si vedano le pagine",
+    "\\bp\\s*\\.?\\s*za\\b": "piazza",
+    "\\bv\\s*\\.?\\s*le\\b": "viale"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "fillers": ["eh", "em", "mm", "mhm", "este"],
+  "contractions": {},
+  "abbreviations": {
+    "\\bsr\\b": "senor ",
+    "\\bsra\\b": "senora ",
+    "\\bsrta\\b": "senorita ",
+    "\\bsres\\b": "senores ",
+    "\\bsras\\b": "senoras ",
+    "\\bdr\\b": "doctor ",
+    "\\bdra\\b": "doctora ",
+    "\\bprof\\b": "profesor ",
+    "\\blic\\b": "licenciado ",
+    "\\bing\\b": "ingeniero ",
+    "\\bud\\b": "usted ",
+    "\\buds\\b": "ustedes ",
+    "\\bvd\\b": "usted ",
+    "\\bvds\\b": "ustedes ",
+    "\\bsto\\b": "santo ",
+    "\\bsta\\b": "santa ",
+    "\\bstos\\b": "santos ",
+    "\\bstas\\b": "santas ",
+    "\\betc\\b": "etcetera ",
+    "\\bp\\s*\\.?\\s*ej\\b": "por ejemplo",
+    "\\bavda\\b": "avenida "
+  }
+}

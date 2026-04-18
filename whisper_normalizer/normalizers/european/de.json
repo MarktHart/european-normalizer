@@ -1,0 +1,41 @@
+{
+  "fillers": ["äh", "ähm", "ah", "hm", "hmm", "mhm", "mh"],
+  "contractions": {
+    "\\bgibt's\\b": "gibt es",
+    "\\bgeht's\\b": "geht es",
+    "\\bist's\\b": "ist es",
+    "\\bwar's\\b": "war es",
+    "\\bhat's\\b": "hat es",
+    "\\bwie's\\b": "wie es",
+    "\\bda's\\b": "das",
+    "\\bso's\\b": "so es",
+    "\\b'ne\\b": "eine",
+    "\\b'nen\\b": "einen",
+    "\\b'nem\\b": "einem",
+    "\\b'ner\\b": "einer",
+    "\\b'nes\\b": "eines"
+  },
+  "abbreviations": {
+    "\\bhr\\b": "herr ",
+    "\\bfr\\b": "frau ",
+    "\\bdr\\b": "doktor ",
+    "\\bprof\\b": "professor ",
+    "\\bdipl\\b": "diplom ",
+    "\\bing\\b": "ingenieur ",
+    "\\bnr\\b": "nummer ",
+    "\\bst\\b": "sankt ",
+    "\\busw\\b": "und so weiter ",
+    "\\betc\\b": "et cetera ",
+    "\\bbzw\\b": "beziehungsweise ",
+    "\\bevtl\\b": "eventuell ",
+    "\\bggf\\b": "gegebenenfalls ",
+    "\\bca\\b": "circa ",
+    "\\bgeb\\b": "geboren ",
+    "\\bgest\\b": "gestorben ",
+    "\\bz\\s*\\.?\\s*b\\b": "zum beispiel",
+    "\\bu\\s*\\.?\\s*a\\b": "unter anderem",
+    "\\bd\\s*\\.?\\s*h\\b": "das heisst",
+    "\\bs\\s*\\.?\\s*o\\b": "siehe oben",
+    "\\bs\\s*\\.?\\s*u\\b": "siehe unten"
+  }
+}
